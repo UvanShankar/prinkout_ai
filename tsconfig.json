@@ -1,0 +1,23 @@
+{
+    "compilerOptions": {
+      "jsx": "react",
+      "target": "es2016",
+      "module": "es2015",
+      "moduleResolution": "node",
+      "rootDir": "./",
+      "outDir": "./dist",
+      "esModuleInterop": true,
+      "forceConsistentCasingInFileNames": true,
+      "strict": true,
+      "noImplicitAny": true,
+      "strictNullChecks": true,
+      "skipLibCheck": true,
+      "allowSyntheticDefaultImports": true,
+      "baseUrl": ".",
+      "paths": {
+        "*": ["node_modules/*"],
+        "@prinkout/*": ["src/*"]
+      }
+    },
+    "extends": "expo/tsconfig.base"
+  }
